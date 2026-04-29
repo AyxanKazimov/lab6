@@ -1,0 +1,31 @@
+.div{
+    display: flex;
+    gap: 20px;
+}
+.div1{
+    border: 1px solid blue;
+    border-radius: 10px;
+    color: white;
+    background-color: blue;
+    padding: 15px;
+}
+.div2{
+    border: 1px solid blue;
+    color: blue;
+    border-radius: 10px;
+    padding: 15px;
+}
+.div3{
+    border: 1px solid green;
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: green;
+}
+.div4{
+    border: 1px solid red;
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: red;
+}
